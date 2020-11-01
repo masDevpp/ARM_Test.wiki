@@ -2,7 +2,6 @@
 https://sourceware.org/binutils/docs/as/Pseudo-Ops.html#Pseudo-Ops
 
 # Linker script function
-To get address or size of segment or region.
 https://sourceware.org/binutils/docs/ld/Builtin-Functions.html#Builtin-Functions
 
 # Compiler option for ARM
